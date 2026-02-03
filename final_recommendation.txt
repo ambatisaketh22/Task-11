@@ -1,0 +1,7 @@
+A/B Testing Final Recommendation
+
+An A/B test was conducted to compare the performance of control and exposed ad campaigns using conversion rate as the key metric.
+
+The exposed group showed a difference in mean conversion rate compared to the control group. Hypothesis testing was performed using an independent t-test at a 95% confidence level.
+
+Based on the obtained p-value, the result is statistically significant. Therefore, it is recommended to deploy the exposed ad campaign to improve overall conversion performance.
